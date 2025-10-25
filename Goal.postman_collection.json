@@ -1,0 +1,284 @@
+{
+	"info": {
+		"_postman_id": "26d97668-932c-4171-83e3-56efa3a5f62b",
+		"name": "Goal",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49394249",
+		"_collection_link": "https://dharmananda20-8804613.postman.co/workspace/Dharmananda's-Workspace~6581a652-188d-4b18-80dc-dbe214b070d9/collection/49394249-26d97668-932c-4171-83e3-56efa3a5f62b?action=share&source=collection_link&creator=49394249"
+	},
+	"item": [
+		{
+			"name": "lihat goal",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InRlc3R0dCIsImVtYWlsIjoidGVzdHR0QHVzZXIuY29tIiwiaWF0IjoxNzYxNDA2NDE4LCJleHAiOjE3NjE0MTAwMTh9.SeSz9kLvoppvUvxUWA_T5ozGeS7p5xLq8Xdc8NPygQU",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/goal",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"goal"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "buat goal",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InRlc3R0dCIsImVtYWlsIjoidGVzdHR0QHVzZXIuY29tIiwiaWF0IjoxNzYxNDA2NDE4LCJleHAiOjE3NjE0MTAwMTh9.SeSz9kLvoppvUvxUWA_T5ozGeS7p5xLq8Xdc8NPygQU",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"goal\": \"naik 10 kg tes\",\r\n  \"targetDate\": \"2025-12-01\",\r\n  \"completed\": true\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/goal",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"goal"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "edit goal",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZmJhMTNiMjEwYzE0NDNjMjJlNGMyMyIsImlhdCI6MTc2MTMyMTQxMiwiZXhwIjoxNzYxMzI4NjEyfQ.fjh3N4O17bYJEWjOC29cVrH4I-d65zzAPsQN4OrBOvQ",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"goal\": \"naik 10 kg\",\r\n  \"targetDate\": \"2025-12-01\",\r\n  \"completed\": true\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/goal/68fcf020fba0482c42e81b55",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"goal",
+						"68fcf020fba0482c42e81b55"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "delete goal",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZmJhMTNiMjEwYzE0NDNjMjJlNGMyMyIsImlhdCI6MTc2MTMyMTQxMiwiZXhwIjoxNzYxMzI4NjEyfQ.fjh3N4O17bYJEWjOC29cVrH4I-d65zzAPsQN4OrBOvQ",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/goal/68fba3514a871ef58730be2a",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"goal",
+						"68fba3514a871ef58730be2a"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Register",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"username\": \"testtt\",\r\n  \"email\": \"testtt@user.com\",\r\n  \"password\": \"123456\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"username\": \"testtt\",\r\n  \"email\": \"testtt@user.com\",\r\n  \"password\": \"123456\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "profile",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InRlc3R0dCIsImVtYWlsIjoidGVzdHR0QHVzZXIuY29tIiwiaWF0IjoxNzYxNDA2NDE4LCJleHAiOjE3NjE0MTAwMTh9.SeSz9kLvoppvUvxUWA_T5ozGeS7p5xLq8Xdc8NPygQU",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/profile",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"profile"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
